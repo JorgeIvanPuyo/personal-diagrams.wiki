@@ -1,6 +1,6 @@
 ## Bienvenido a la Wiki de documentos varios de Jorge Ivan Puyo. 
 ------------------------------------------------------------
-### Factupro Aplicación de gestión de facturación.
+### [Factupro Aplicación de gestión de facturación](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/FactuPro)
 
 ### Experimento de disponibilidad para clase de Arquitecturas Agiles Maestria Miso Uniandes.
 
