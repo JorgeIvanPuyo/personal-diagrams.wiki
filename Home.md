@@ -1,11 +1,9 @@
 ## Bienvenido a la Wiki de documentos varios de Jorge Ivan Puyo. 
 ------------------------------------------------------------
-### [Factupro Aplicación de gestión de facturación](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/FactuPro)
+### [Factupro](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/FactuPro) - Aplicación de gestión de facturación  
 
-### Experimento de disponibilidad para clase de Arquitecturas Agiles Maestria Miso Uniandes.
+### [Proyecto Cloud Native](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/Cloud2) - MISO UniAndes  
 
-### Aplicación de Drones altamente escalable y disponible desplegada en GCP. Proyecto materia Cloud Maestria Miso Uniandes. 
+### [Proyecto Cloud]() - Miso Uniandes
 
-### Aplicación de gestión completa para empresa de mensajeria. Proyecto de la materia Cloud Native Maestria Miso Uniandes. 
-
-### Coordimate Aplicación para gestión de alarmas y recordatorios. Proyecto de la materia UX Maestria Miso Uniandes.
+### [Coordimate Proyecto mejoramiento UX]() - Aplicación para gestión de alarmas y recordatorios. Proyecto de la materia UX MISO Uniandes
