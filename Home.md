@@ -4,4 +4,4 @@
 
 ### [Proyecto Cloud Native](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/Cloud2) - MISO UniAndes  
 
-### [Coordimate Proyecto mejoramiento UX]() - Aplicación para gestión de alarmas y recordatorios. Proyecto de la materia UX MISO Uniandes
+### [Coordimate Proyecto mejoramiento UX](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/Coordimate) - Aplicación para gestión de alarmas y recordatorios. Proyecto de la materia UX MISO Uniandes
