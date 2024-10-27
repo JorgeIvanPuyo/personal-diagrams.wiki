@@ -1,5 +1,3 @@
-# Clase 2: Sintaxis y Tipos de Datos
-
 ### Objetivos de la Clase:
 1. Comprender la sintaxis básica de Python y el flujo de código.
 2. Explorar los tipos de datos fundamentales en Python y sus usos.
