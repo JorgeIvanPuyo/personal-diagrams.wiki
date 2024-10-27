@@ -2,7 +2,7 @@
 
 ## Nivel Básico
 
-### Clase 1: Introducción a Python y Configuración del Entorno de Desarrollo
+### [Clase 1: Introducción a Python y Configuración del Entorno de Desarrollo](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/Clase-1:-Introducci%C3%B3n-a-Python-y-Configuraci%C3%B3n-del-Entorno-de-Desarrollo)
 - **Resumen**: Exploraremos qué es Python, sus aplicaciones y cómo instalar y configurar un entorno de desarrollo (IDEs como PyCharm o VSCode).
 - **Ejercicio**: Crear un archivo Python e imprimir un saludo personalizado.
 - **Tip**: La configuración adecuada ahorra tiempo y permite mantener un flujo de trabajo efectivo.
