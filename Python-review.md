@@ -8,7 +8,7 @@
 - **Tip**: La configuración adecuada ahorra tiempo y permite mantener un flujo de trabajo efectivo.
 - **TI Actual**: Python es uno de los lenguajes más populares en TI para desarrollo web, automatización y análisis de datos.
 
-### Clase 2: Sintaxis y Tipos de Datos
+### [Clase 2: Sintaxis y Tipos de Datos](https://github.com/JorgeIvanPuyo/personal-diagrams/wiki/Clase-2:-Sintaxis-y-Tipos-de-Datos)
 - **Resumen**: Explicaremos la sintaxis básica y tipos de datos como `int`, `float`, `str` y `bool`.
 - **Ejercicio**: Asignar y mostrar variables de diferentes tipos de datos.
 - **Tip**: La comprensión de tipos de datos ayuda a la gestión eficiente de la memoria.
