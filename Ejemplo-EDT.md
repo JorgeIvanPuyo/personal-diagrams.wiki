@@ -1,0 +1,42 @@
+- SGNP Proyecto
+  - 1. Gerencia de Proyecto
+    - 1.1 Planeación
+    - 1.2 Estimación
+    - 1.3 Reportes
+  - 2. Gestión de Usuarios
+    - 2.1 Inscripción
+      - 2.1.1 Creación del formulario de inscripción
+      - 2.1.2 Envío de formulario a clientes
+      - 2.1.3 Actualización de la base de datos
+    - 2.2 Publicidad
+      - 2.2.1 Diseño de banner publicitario
+      - 2.2.2 Programación de correos publicitarios
+    - 2.3 Recordatorios
+      - 2.3.1 Generación de plantilla de correos
+      - 2.3.2 Envío de correos a usuarios
+  - 3. Adecuación de Infraestructura
+    - 3.1 Adquisición de servidores
+    - 3.2 Configuración del balanceador de red
+    - 3.3 Configuración de balanceador de carga
+    - 3.4 Pruebas de carga
+    - 3.5 Pruebas de estrés
+    - 3.6 Configuración de autoescalado
+  - 4. Implementación de Funcionalidades
+    - 4.1 Fase de Inicio
+      - 4.1.1 Definición del alcance
+      - 4.1.2 Detalle de historias de usuario
+      - 4.1.3 Preparación de ambiente de trabajo
+    - 4.2 Sprint 1
+      - 4.2.1 Planeación del Sprint
+      - 4.2.2 Desarrollo del Sprint
+      - 4.2.3 Implementación de historias de usuario
+      - 4.2.4 Refinamiento de historias
+      - 4.2.5 Revisión
+      - 4.2.6 Retrospectiva
+    - 4.3 Sprint 2
+      - 4.3.1 Planeación del Sprint
+      - 4.3.2 Desarrollo del Sprint
+      - 4.3.3 Implementación de historias de usuario
+      - 4.3.4 Refinamiento de historias
+      - 4.3.5 Revisión
+      - 4.3.6 Retrospectiva
